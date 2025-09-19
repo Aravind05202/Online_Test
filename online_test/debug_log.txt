@@ -1,0 +1,66 @@
+Array
+(
+    [0] => Array
+        (
+            [question_id] => 66df23e91e235
+            [question] => what is your name
+            [selected] => 66df23e924ebb
+        )
+
+    [1] => Array
+        (
+            [question_id] => 66df24bb4b772
+            [question] => what is your name
+        )
+
+    [2] => Array
+        (
+            [question_id] => 66df26fed9116
+            [question] => what is your age?
+        )
+
+    [3] => Array
+        (
+            [question_id] => 66df26fee4e8d
+            [question] => what is your height?
+            [selected] => 66df26fee9287
+        )
+
+    [4] => Array
+        (
+            [question_id] => 66e030322bae6
+            [question] => what is your age?
+            [selected] => 66e030323804e
+        )
+
+    [5] => Array
+        (
+            [question_id] => 66e030323c811
+            [question] => what is your height?
+        )
+
+    [6] => Array
+        (
+            [question_id] => 6712907f1f83f
+            [question] => Which animal is known as the king of the jungle?
+        )
+
+    [7] => Array
+        (
+            [question_id] => 6712907f3680a
+            [question] => Name the largest planet of our Solar System?
+        )
+
+)
+
+INSERT INTO exam_info 
+            (pk_exam_id, exam_session_id, fk_org_id, fk_class_id, fk_subject_id, fk_question_id, fk_user_selected_answer_id, exam_taken_by) 
+            VALUES 
+            ('67c40a8e744ea', '67c40a8e73aec', '66d6c6cb1bacd', '66df12d9e743b', '66df12e433937', '66df23e91e235', '66df23e924ebb', 'admin@shss.com')
+INSERT INTO exam_info 
+            (pk_exam_id, exam_session_id, fk_org_id, fk_class_id, fk_subject_id, fk_question_id, fk_user_selected_answer_id, exam_taken_by) 
+            VALUES 
+            ('67c40a8e846ed', '67c40a8e73aec', '66d6c6cb1bacd', '66df12d9e743b', '66df12e433937', '66df24bb4b772', 'Not Attempted', 'admin@shss.com')[{"question_id":"66df23e91e235","question":"what is your name","selected":"66df23e9221aa"},{"question_id":"66df26fed9116","question":"what is your age?","selected":"Not Answered"},{"question_id":"66df26fee4e8d","question":"what is your height?","selected":"66df26fee71c1"},{"question_id":"66e030322bae6","question":"what is your age?","selected":"Not Answered"},{"question_id":"66e030323c811","question":"what is your height?","selected":"66e0303240bb6"},{"question_id":"6712907f1f83f","question":"Which animal is known as the king of the jungle?","selected":"Not Answered"},{"question_id":"6712907f3680a","question":"Name the largest planet of our Solar System?","selected":"Not Answered"}]
+[{"question_id":"66df23e91e235","question":"what is your name","selected":"66df23e9221aa"},{"question_id":"66df26fed9116","question":"what is your age?","selected":"Not Answered"},{"question_id":"66df26fee4e8d","question":"what is your height?","selected":"66df26feeb997"},{"question_id":"66e030322bae6","question":"what is your age?","selected":"Not Answered"},{"question_id":"66e030323c811","question":"what is your height?","selected":"66e0303240bb6"},{"question_id":"6712907f1f83f","question":"Which animal is known as the king of the jungle?","selected":"Not Answered"},{"question_id":"6712907f3680a","question":"Name the largest planet of our Solar System?","selected":"Not Answered"}]
+Inserting: QID = 66df23e91e235, Answer = 66df23e9221aa 
+Inserting: QID = 66df26fed9116, Answer = Not Answered 

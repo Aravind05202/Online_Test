@@ -1,0 +1,38 @@
+2025-07-20 15:34:32 Connection: opening to smtp.gmail.com:587, timeout=300, options=array()<br>
+2025-07-20 15:34:32 Connection: opened<br>
+2025-07-20 15:34:32 SERVER -&gt; CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-23e3b708758sm43132725ad.232 - gsmtp<br>
+2025-07-20 15:34:32 CLIENT -&gt; SERVER: EHLO localhost<br>
+2025-07-20 15:34:32 SERVER -&gt; CLIENT: 250-smtp.gmail.com at your service, [2401:4900:1cc8:2357:c5ad:3387:8bb6:68c1]250-SIZE 35882577250-8BITMIME250-STARTTLS250-ENHANCEDSTATUSCODES250-PIPELINING250-CHUNKING250 SMTPUTF8<br>
+2025-07-20 15:34:32 CLIENT -&gt; SERVER: STARTTLS<br>
+2025-07-20 15:34:32 SERVER -&gt; CLIENT: 220 2.0.0 Ready to start TLS<br>
+2025-07-20 15:34:32 CLIENT -&gt; SERVER: EHLO localhost<br>
+2025-07-20 15:34:33 SERVER -&gt; CLIENT: 250-smtp.gmail.com at your service, [2401:4900:1cc8:2357:c5ad:3387:8bb6:68c1]250-SIZE 35882577250-8BITMIME250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH250-ENHANCEDSTATUSCODES250-PIPELINING250-CHUNKING250 SMTPUTF8<br>
+2025-07-20 15:34:33 CLIENT -&gt; SERVER: AUTH LOGIN<br>
+2025-07-20 15:34:33 SERVER -&gt; CLIENT: 334 VXNlcm5hbWU6<br>
+2025-07-20 15:34:33 CLIENT -&gt; SERVER: [credentials hidden]<br>
+2025-07-20 15:34:33 SERVER -&gt; CLIENT: 334 UGFzc3dvcmQ6<br>
+2025-07-20 15:34:33 CLIENT -&gt; SERVER: [credentials hidden]<br>
+2025-07-20 15:34:33 SERVER -&gt; CLIENT: 235 2.7.0 Accepted<br>
+2025-07-20 15:34:33 CLIENT -&gt; SERVER: MAIL FROM:&lt;aravind11201004@gmail.com&gt;<br>
+2025-07-20 15:34:34 SERVER -&gt; CLIENT: 250 2.1.0 OK d9443c01a7336-23e3b708758sm43132725ad.232 - gsmtp<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: RCPT TO:&lt;www.aravind05.05.2002@gmail.com&gt;<br>
+2025-07-20 15:34:34 SERVER -&gt; CLIENT: 250 2.1.5 OK d9443c01a7336-23e3b708758sm43132725ad.232 - gsmtp<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: DATA<br>
+2025-07-20 15:34:34 SERVER -&gt; CLIENT: 354 Go ahead d9443c01a7336-23e3b708758sm43132725ad.232 - gsmtp<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: Date: Sun, 20 Jul 2025 15:34:32 +0000<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: To: John Doe &lt;www.aravind05.05.2002@gmail.com&gt;<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: From: Aravind S &lt;aravind11201004@gmail.com&gt;<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: Subject: Your Exam Results - PHP Basics Test<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: Message-ID: &lt;QfJGGNo9iFffp1sOOmLIDpXqrLiTYryC6oD8rTR1fKI@localhost&gt;<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: X-Mailer: PHPMailer 6.10.0 (https://github.com/PHPMailer/PHPMailer)<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: MIME-Version: 1.0<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: Content-Type: text/html; charset=iso-8859-1<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: <br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: &lt;h2&gt;Exam Results: PHP Basics Test&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Name:&lt;/strong&gt; John Doe&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Score:&lt;/strong&gt; 85 / 100&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Question Details:&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;strong&gt;Q:&lt;/strong&gt; What is PHP?&lt;br&gt;&lt;strong&gt;Your Answer:&lt;/strong&gt; A scripting language&lt;br&gt;&lt;strong&gt;Correct Answer:&lt;/strong&gt; A scripting language&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Q:&lt;/strong&gt; What does echo do?&lt;br&gt;&lt;strong&gt;Your Answer:&lt;/strong&gt; Displays output&lt;br&gt;&lt;strong&gt;Correct Answer:&lt;/strong&gt; Displays output&lt;/li&gt;&lt;br&gt;&lt;li&gt;&lt;strong&gt;Q:&lt;/strong&gt; Which tag is used for PHP?&lt;br&gt;&lt;strong&gt;Your Answer:&lt;/strong&gt; &lt;?php&gt;&lt;br&gt;&lt;strong&gt;Correct Answer:&lt;/strong&gt; &lt;?php&gt;&lt;/li&gt;&lt;br&gt;&lt;/ol&gt;&lt;p&gt;Thank you for participating!&lt;/p&gt;<br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: <br>
+2025-07-20 15:34:34 CLIENT -&gt; SERVER: .<br>
+2025-07-20 15:34:36 SERVER -&gt; CLIENT: 250 2.0.0 OK  1753025683 d9443c01a7336-23e3b708758sm43132725ad.232 - gsmtp<br>
+2025-07-20 15:34:36 CLIENT -&gt; SERVER: QUIT<br>
+2025-07-20 15:34:36 SERVER -&gt; CLIENT: 221 2.0.0 closing connection d9443c01a7336-23e3b708758sm43132725ad.232 - gsmtp<br>
+2025-07-20 15:34:36 Connection: closed<br>
+✅ Result email has been sent successfully.
